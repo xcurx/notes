@@ -98,6 +98,9 @@ After running the seed endpoint (`/api/sign-up`), you can use these test credent
 
 ## Key Features Demonstrated
 
+### Approach
+- Shared schema with a tenantId column
+
 ### Note Limit Enforcement
 - Free plan users are limited to 3 notes per tenant
 - When limit is reached, a prominent upgrade notification appears
